@@ -1,7 +1,7 @@
-# sower 的密码，需要服务端、客户端同步
+## sower 的密码，需要服务端、客户端同步
 password="" # sower password
 
-# 客户端的配置项
+## 客户端的配置项
 [client]
   # 连接的 sower 服务端所在机器的域名，也可以填写 socks5 服务地址，配置 sower 为二级代理
   address = "" # aa.bb.cc, socks5://127.0.0.1:1080
@@ -31,7 +31,7 @@ password="" # sower password
     # dynamic_list 是 sower 自动检测出需要进行代理访问的地址，会自动刷新
     dynamic_list = []
 
-# 服务端的配置项
+## 服务端的配置项
 [server]
   # sower 支持自动获取 https 证书，此为之动获取时使用的 email
   cert_email = "" # eg: user@aa.bb.cc
