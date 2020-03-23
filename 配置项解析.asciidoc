@@ -1,3 +1,5 @@
+https://github.com/wweir/sower/blob/master/conf/sower.toml[这里]有一个默认的配置模板
+
 ## sower 的密码，需要服务端、客户端同步
 password="" # sower password
 
