@@ -1,3 +1,4 @@
+```HCL
 remote {
     type = "sower"
     addr = "proxy.com"
@@ -79,3 +80,4 @@ router "country" {
         "fe80::/10",
     ]
 }
+```
