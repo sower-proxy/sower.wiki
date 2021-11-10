@@ -12,7 +12,7 @@ dns {
     fallback = "223.5.5.5"
 }
 
-socks5 {
+socks_5 {
     addr = ":1080"
 }
 
